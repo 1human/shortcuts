@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shortcuts</string>
+    <string name="pay_widget_label">Shortcuts</string>
+    <string name="pay_wechat">WeChat Pay</string>
+    <string name="pay_wechat_scan">WeChat Scan</string>
+    <string name="pay_alipay">Alipay Pay</string>
+    <string name="pay_scan">Alipay Scan</string>
+    <string name="pay_bus">Alipay Transit</string>
+
+    <string name="subtitle">Widget: WeChat Pay/Scan · Alipay Pay/Scan/Transit · any app shortcut</string>
+    <string name="add_shortcut">＋ Add app shortcut</string>
+    <string name="refresh_short">Refresh</string>
+    <string name="order_title">Widget icon order</string>
+    <string name="order_hint">Long-press to drag (5 per row); double-tap an icon to show × and delete</string>
+    <string name="restore_hidden">Restore hidden built-ins (%1$d)</string>
+    <string name="refresh_widget">Refresh widget</string>
+    <string name="toast_refreshed">Widget refreshed</string>
+    <string name="toast_deleted">Deleted: %1$s</string>
+    <string name="toast_hidden">Hidden: %1$s</string>
+    <string name="help_text">Tap an icon to open its shortcut; long-press to drag; double-tap to show × and delete.\nIcons come from each app\'s desktop shortcuts; "Add app shortcut" reads public shortcuts of any installed app.</string>
+
+    <string name="picker_title">Add App Shortcut</string>
+    <string name="picker_refresh">Refresh</string>
+    <string name="picker_search_hint">Search apps or shortcuts</string>
+    <string name="picker_loading">Loading shortcuts…</string>
+    <string name="picker_refreshing">Refreshing shortcuts (allow Root if prompted)…</string>
+    <string name="picker_empty">No shortcuts found: make sure Root is granted in KernelSU; some apps do not expose shortcuts.</string>
+    <string name="picker_count">%1$d shortcuts. Tap to add (max %2$d); drag to reorder in app; tap Refresh to rescan for new apps</string>
+    <string name="picker_search_result">Found %2$d shortcuts for "%1$s"</string>
+    <string name="picker_no_match">No matching shortcuts</string>
+    <string name="picker_added">Added: %1$s</string>
+    <string name="picker_limit">Maximum %1$d shortcuts</string>
+
+    <string name="launch_failed">Failed to open: %1$s</string>
+    <string name="shortcut_missing">Shortcut no longer exists</string>
+    <string name="cannot_open_shortcut">Unable to open this shortcut</string>
+    <string name="alipay_not_installed">Alipay is not installed</string>
+    <string name="wechat_not_installed">WeChat is not installed</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">快捷方式</string>
+    <string name="pay_widget_label">快捷方式</string>
+    <string name="pay_wechat">微信付款码</string>
+    <string name="pay_wechat_scan">微信扫一扫</string>
+    <string name="pay_alipay">支付宝付款码</string>
+    <string name="pay_scan">支付宝扫一扫</string>
+    <string name="pay_bus">支付宝乘车码</string>
+
+    <string name="subtitle">桌面小部件：微信付款码/扫一扫 · 支付宝付款码/扫一扫/乘车码 · 任意 App 快捷方式</string>
+    <string name="add_shortcut">＋ 添加 App 快捷方式</string>
+    <string name="refresh_short">刷新</string>
+    <string name="order_title">小部件图标顺序</string>
+    <string name="order_hint">长按拖动排序（每排 5 个）；双击图标显示 × 删除</string>
+    <string name="restore_hidden">恢复已隐藏的内置按钮（%1$d）</string>
+    <string name="refresh_widget">刷新桌面小部件</string>
+    <string name="toast_refreshed">已刷新小部件</string>
+    <string name="toast_deleted">已删除：%1$s</string>
+    <string name="toast_hidden">已隐藏：%1$s</string>
+    <string name="help_text">单击图标打开对应快捷方式，长按拖动排序；双击图标右上角 × 删除。\n图标取自各 App 的桌面快捷方式；「添加 App 快捷方式」可读取任意已安装 App 公开的快捷方式。</string>
+
+    <string name="picker_title">添加 App 快捷方式</string>
+    <string name="picker_refresh">刷新</string>
+    <string name="picker_search_hint">搜索应用或快捷方式</string>
+    <string name="picker_loading">正在加载快捷方式列表…</string>
+    <string name="picker_refreshing">正在刷新快捷方式列表（如弹出 Root 授权请允许）…</string>
+    <string name="picker_empty">未读取到快捷方式：请确认已在 KernelSU 中允许 Root 授权；部分 App 未向桌面开放快捷方式。</string>
+    <string name="picker_count">共 %1$d 个快捷方式，点击即可添加（最多 %2$d 个）；返回应用后长按图标可拖动排序；右上角「刷新」可重新扫描新应用</string>
+    <string name="picker_search_result">搜索“%1$s”找到 %2$d 个快捷方式</string>
+    <string name="picker_no_match">没有匹配的快捷方式</string>
+    <string name="picker_added">已添加：%1$s</string>
+    <string name="picker_limit">最多 %1$d 个</string>
+
+    <string name="launch_failed">打开失败：%1$s</string>
+    <string name="shortcut_missing">快捷方式已不存在</string>
+    <string name="cannot_open_shortcut">无法打开该快捷方式</string>
+    <string name="alipay_not_installed">未安装支付宝</string>
+    <string name="wechat_not_installed">未安装微信</string>
+</resources>
